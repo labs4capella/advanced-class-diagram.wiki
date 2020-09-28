@@ -1,5 +1,19 @@
 # Advanced Class Diagram for Capella
 
+## Functionalities
+Let's consider this data model:
+
+![](https://github.com/labs4capella/advanced-class-diagram/blob/master/docs/DiagramFull.JPG)
+
+If we remove some elements from the diagram, we will be missing a lot of information on the remaining classes:
+
+![](https://github.com/labs4capella/advanced-class-diagram/blob/master/docs/DiagramPartial.JPG)
+
+The purpose of Advanced Class Diagram for Capella is to compute the missing information in order to display meaningfull information on the remaining elements:
+
+![](https://github.com/labs4capella/advanced-class-diagram/blob/master/docs/AdvancedClassDiagram.JPG)
+
+(in this example no modification has been performed in the Capella model)
 
 ## Releases
 * First release: [v1.0 20200928](https://github.com/labs4capella/advanced-class-diagram/files/5291367/advanced-class-diagram_20200928.zip)
@@ -14,6 +28,8 @@ Then select an element in your Capella model (in a diagram or Project explorer) 
 
 ![](https://github.com/labs4capella/advanced-class-diagram/blob/master/docs/ViewpointManager.png)
 
-Then, a new layer can be activated on Capella Class Diagram [CDB] with computed information (properties, operations and relation between classes)
+Then, a new layer called Advanced Class Diagram can be activated on Capella Class Diagram [CDB]
 
 ![](https://github.com/labs4capella/advanced-class-diagram/blob/master/docs/LayerActivation.png)
+
+This layer completes the class diagram with computed information (properties, operations and relation between classes)
