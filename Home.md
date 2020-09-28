@@ -10,7 +10,7 @@ Unzip into the dropins folder of your Capella installation then start Capella.
 
 First, the Viewpoint Manager has to be used in order to activate the viewpoint on the target Capella model.
 Open the Viewpoint Manager using Window / Show View / Other, then search for Viewpoint Manager.
-Then select an element in your Capella model (in a diagram or Project explorer) then right click on Advanced Class Diagram in the Viewpoint Manager, reference
+Then select an element in your Capella model (in a diagram or Project explorer) then right click on Advanced Class Diagram in the Viewpoint Manager, reference.
 
 
 Then, a new layer can be activated on Capella Class Diagram [CDB] with computed information (properties, operations and relation between classes)
