@@ -16,7 +16,8 @@ The purpose of Advanced Class Diagram for Capella is to compute the missing info
 (in this example no modification has been performed in the Capella model)
 
 ## Releases
-* First release: [v1.0 20200928](https://github.com/labs4capella/advanced-class-diagram/files/5291367/advanced-class-diagram_20200928.zip)
+Advanced Class diagram is normaly not dependant from Capella version
+* First release (tested with Capella 1.4.1): [v1.0 20200928](https://github.com/labs4capella/advanced-class-diagram/files/5291367/advanced-class-diagram_20200928.zip)
 
 ## Installation and How to use
 Download the Advanced Class Diagram Release.
